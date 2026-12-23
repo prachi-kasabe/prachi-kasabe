@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Prachi Kasabe
 
-<!--
-**prachi-kasabe/prachi-kasabe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year Computer Science and Engineering student.
+I have a basic understanding of programming and web development. I interested in learning new technologies and improving my coding skills through practical work.
+Currently, I'm learning React.js and Python and working on my final-year project, EduSync – Academic Hub.
 
-Here are some ideas to get you started:
+Technologies
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Exploring 
+- FastAPI
+- Firebase
+- Web Development
+
+A Little About Me
+
+- Interested in software development
+- Learning and practicing web development.
+- Always trying to improve my programming skills.
+- Working on academic projects.
+
+Thanks for visiting my profile.
